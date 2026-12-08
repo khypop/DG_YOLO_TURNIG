@@ -1,0 +1,1 @@
+{"data": "c:\\task\\\uae40\ud638\uc5f0_\uc870\uc720\uc9c4\\dataset_drone\\data.yaml", "stats": {"train": {"images": 5472, "counts": [564, 645, 513, 580, 609]}, "val": {"images": 517, "counts": [67, 53, 85, 49, 53]}, "test": {"images": 283, "counts": [31, 31, 39, 30, 30]}}}

@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Helicopter', 'UAV', 'airplane', 'birds', 'drone']
+
+roboflow:
+  workspace: 1-ph0yl
+  project: military-drone-detection-za5mc
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/1-ph0yl/military-drone-detection-za5mc/dataset/1
